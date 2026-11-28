@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="제주 고기국수 한 그릇 일러스트">
+  <defs>
+    <linearGradient id="woodTbl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EFE6"/>
+      <stop offset="100%" stop-color="#E6D5B8"/>
+    </linearGradient>
+    <radialGradient id="broth" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="75%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#woodTbl)"/>
+  <!-- 나무 쟁반 매트 -->
+  <rect x="135" y="65" width="530" height="370" rx="28" fill="#D6B98C" opacity="0.45"/>
+  <!-- 나무 젓가락 -->
+  <line x1="560" y1="100" x2="635" y2="410" stroke="#78350F" stroke-width="10" stroke-linecap="round"/>
+  <line x1="582" y1="96" x2="655" y2="406" stroke="#92400E" stroke-width="10" stroke-linecap="round"/>
+  <!-- 국수 그릇 그림자 및 도자기 사발 -->
+  <ellipse cx="385" cy="268" rx="188" ry="172" fill="#78350F" opacity="0.16"/>
+  <circle cx="375" cy="255" r="175" fill="#292524" stroke="#44403C" stroke-width="8"/>
+  <!-- 뽀얀 사골 육수 -->
+  <circle cx="375" cy="255" r="154" fill="url(#broth)"/>
+  <!-- 굵직한 중면 곡선 -->
+  <g fill="none" stroke="#F59E0B" stroke-width="9" stroke-linecap="round" opacity="0.65">
+    <path d="M265 255 Q320 205 385 255 T485 245"/>
+    <path d="M255 280 Q325 235 390 280 T490 272"/>
+    <path d="M275 305 Q335 265 400 305 T475 298"/>
+  </g>
+  <!-- 도톰한 돼지고기 수육 고명 -->
+  <g stroke="#92400E" stroke-width="2.5">
+    <rect x="285" y="165" width="76" height="44" rx="14" transform="rotate(-14 323 187)" fill="#FDE68A"/>
+    <rect x="292" y="175" width="62" height="24" rx="8" transform="rotate(-14 323 187)" fill="#D97706" opacity="0.45"/>
+    <rect x="348" y="155" width="78" height="44" rx="14" transform="rotate(6 387 177)" fill="#FDE68A"/>
+    <rect x="355" y="165" width="64" height="24" rx="8" transform="rotate(6 387 177)" fill="#D97706" opacity="0.45"/>
+    <rect x="408" y="175" width="76" height="44" rx="14" transform="rotate(22 446 197)" fill="#FDE68A"/>
+    <rect x="415" y="185" width="62" height="24" rx="8" transform="rotate(22 446 197)" fill="#D97706" opacity="0.45"/>
+  </g>
+  <!-- 송송 썬 쪽파와 김가루·고춧가루 포인트 -->
+  <g fill="#16A34A">
+    <circle cx="345" cy="255" r="10"/><circle cx="368" cy="246" r="9"/><circle cx="388" cy="262" r="10"/>
+    <circle cx="362" cy="272" r="9"/><circle cx="405" cy="248" r="8"/><circle cx="332" cy="270" r="8"/>
+  </g>
+  <circle cx="372" cy="256" r="12" fill="#DC2626" opacity="0.8"/>
+  <!-- 따뜻한 김(스팀) -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <path d="M325 115 Q310 85 328 55"/>
+    <path d="M378 105 Q363 75 382 45"/>
+    <path d="M430 115 Q415 85 433 55"/>
+  </g>
+</svg>

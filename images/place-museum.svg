@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="제주교육박물관 일러스트">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="55%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#F5F5F4"/>
+    </linearGradient>
+    <linearGradient id="roof1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C2410C"/>
+      <stop offset="100%" stop-color="#9A3412"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky1)"/>
+  <!-- 한라산 실루엣 -->
+  <path d="M0 320 Q220 250 390 215 Q420 208 450 215 Q620 255 800 315 L800 500 L0 500 Z" fill="#D6D3D1" opacity="0.55"/>
+  <!-- 잔디 마당 -->
+  <rect x="0" y="340" width="800" height="160" fill="#DCFCE7"/>
+  <path d="M310 500 L370 365 L430 365 L490 500 Z" fill="#E7E5E4"/>
+  <!-- 박물관 본관 -->
+  <rect x="175" y="195" width="450" height="175" rx="8" fill="#FAF8F5" stroke="#D6D3D1" stroke-width="3"/>
+  <polygon points="150,200 400,115 650,200" fill="url(#roof1)"/>
+  <!-- 중앙 현관 및 기둥 -->
+  <rect x="330" y="235" width="140" height="135" fill="#F5F5F4" stroke="#A8A29E" stroke-width="2"/>
+  <rect x="365" y="265" width="70" height="105" rx="4" fill="#78350F"/>
+  <line x1="400" y1="265" x2="400" y2="370" stroke="#FDE68A" stroke-width="2"/>
+  <!-- 창문 디테일 -->
+  <g fill="#BAE6FD" stroke="#78716C" stroke-width="2">
+    <rect x="210" y="235" width="48" height="52" rx="4"/>
+    <rect x="270" y="235" width="48" height="52" rx="4"/>
+    <rect x="482" y="235" width="48" height="52" rx="4"/>
+    <rect x="542" y="235" width="48" height="52" rx="4"/>
+    <rect x="210" y="302" width="48" height="44" rx="4"/>
+    <rect x="270" y="302" width="48" height="44" rx="4"/>
+    <rect x="482" y="302" width="48" height="44" rx="4"/>
+    <rect x="542" y="302" width="48" height="44" rx="4"/>
+  </g>
+  <!-- 시계탑 포인트 -->
+  <circle cx="400" cy="172" r="20" fill="#FFFBEB" stroke="#9A3412" stroke-width="4"/>
+  <line x1="400" y1="172" x2="400" y2="160" stroke="#78350F" stroke-width="3" stroke-linecap="round"/>
+  <line x1="400" y1="172" x2="410" y2="176" stroke="#78350F" stroke-width="3" stroke-linecap="round"/>
+  <!-- 제주 현무암 돌담과 나무 -->
+  <g fill="#44403C">
+    <rect x="40" y="365" width="230" height="32" rx="8"/>
+    <rect x="530" y="365" width="230" height="32" rx="8"/>
+  </g>
+  <g fill="#57534E">
+    <circle cx="70" cy="380" r="10"/><circle cx="105" cy="382" r="11"/><circle cx="142" cy="379" r="10"/><circle cx="180" cy="382" r="11"/><circle cx="220" cy="380" r="10"/>
+    <circle cx="565" cy="380" r="10"/><circle cx="602" cy="382" r="11"/><circle cx="640" cy="379" r="10"/><circle cx="680" cy="382" r="11"/><circle cx="720" cy="380" r="10"/>
+  </g>
+  <!-- 푸른 나무들 -->
+  <rect x="98" y="295" width="14" height="72" fill="#78350F"/>
+  <circle cx="105" cy="272" r="46" fill="#15803D"/>
+  <circle cx="82" cy="288" r="32" fill="#16A34A"/>
+  <rect x="688" y="295" width="14" height="72" fill="#78350F"/>
+  <circle cx="695" cy="272" r="46" fill="#15803D"/>
+  <circle cx="718" cy="288" r="32" fill="#16A34A"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="갓 구운 소금빵과 애플잠봉뵈르 베이커리 일러스트">
+  <defs>
+    <linearGradient id="breadGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="55%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="#FFFBEB"/>
+  <!-- 우드 트레이 -->
+  <rect x="95" y="95" width="610" height="320" rx="34" fill="#D97706" opacity="0.22"/>
+  <rect x="115" y="112" width="570" height="286" rx="26" fill="#FAF8F5" stroke="#E7E5E4" stroke-width="4"/>
+  <!-- 노릇바삭한 소금빵(시오빵) 1 -->
+  <g transform="translate(265, 250) rotate(-14)">
+    <ellipse cx="0" cy="0" rx="118" ry="62" fill="url(#breadGold)"/>
+    <ellipse cx="0" cy="-4" rx="76" ry="52" fill="#F59E0B" stroke="#92400E" stroke-width="4"/>
+    <ellipse cx="0" cy="-8" rx="38" ry="44" fill="#FBBF24" stroke="#92400E" stroke-width="4"/>
+    <!-- 펄 솔트 알갱이 -->
+    <circle cx="-12" cy="-18" r="3.5" fill="#FFFFFF"/><circle cx="6" cy="-12" r="3.5" fill="#FFFFFF"/>
+    <circle cx="-4" cy="-4" r="3" fill="#FFFFFF"/><circle cx="14" cy="-22" r="3" fill="#FFFFFF"/>
+  </g>
+  <!-- 애플잠봉뵈르 바게트 샌드위치 -->
+  <g transform="translate(525, 255) rotate(10)">
+    <rect x="-115" y="-52" width="230" height="96" rx="44" fill="#D97706"/>
+    <!-- 사과 슬라이스 & 버터 & 잠봉 햄 -->
+    <path d="M-95 0 Q-50 -22 0 0 T95 0" fill="none" stroke="#FDA4AF" stroke-width="18" stroke-linecap="round"/>
+    <rect x="-78" y="-16" width="65" height="16" rx="4" fill="#FEF08A"/>
+    <rect x="8" y="-16" width="65" height="16" rx="4" fill="#FEF08A"/>
+    <rect x="-110" y="-48" width="220" height="44" rx="22" fill="#F59E0B"/>
+    <line x1="-65" y1="-38" x2="-35" y2="-18" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
+    <line x1="-10" y1="-38" x2="20" y2="-18" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
+    <line x1="45" y1="-38" x2="75" y2="-18" stroke="#92400E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

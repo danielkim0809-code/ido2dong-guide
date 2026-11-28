@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="제주도서관 및 학생문화원 일러스트">
+  <defs>
+    <linearGradient id="bgLib" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="50%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#FFEDD5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgLib)"/>
+  <!-- 창밖 푸른 숲 배경 -->
+  <rect x="85" y="65" width="630" height="275" rx="18" fill="#D1FAE5" stroke="#A7F3D0" stroke-width="4"/>
+  <circle cx="180" cy="240" r="95" fill="#34D399" opacity="0.45"/>
+  <circle cx="610" cy="220" r="110" fill="#10B981" opacity="0.35"/>
+  <circle cx="420" cy="260" r="85" fill="#6EE7B7" opacity="0.5"/>
+  <!-- 아치형 도서관 창틀 -->
+  <line x1="295" y1="65" x2="295" y2="340" stroke="#78716C" stroke-width="6"/>
+  <line x1="505" y1="65" x2="505" y2="340" stroke="#78716C" stroke-width="6"/>
+  <line x1="85" y1="205" x2="715" y2="205" stroke="#78716C" stroke-width="5"/>
+  <!-- 우드 책장과 책들 -->
+  <rect x="60" y="320" width="680" height="145" rx="10" fill="#92400E"/>
+  <rect x="78" y="336" width="644" height="112" rx="6" fill="#78350F"/>
+  <!-- 다양한 컬러의 책등 -->
+  <g>
+    <rect x="96" y="348" width="22" height="96" rx="3" fill="#EA580C"/>
+    <rect x="122" y="356" width="18" height="88" rx="3" fill="#F59E0B"/>
+    <rect x="144" y="344" width="24" height="100" rx="3" fill="#0F766E"/>
+    <rect x="172" y="352" width="20" height="92" rx="3" fill="#FAF8F5"/>
+    <rect x="196" y="346" width="22" height="98" rx="3" fill="#0284C7"/>
+    <rect x="224" y="355" width="18" height="89" rx="3" fill="#DC2626"/>
+    <rect x="260" y="350" width="24" height="94" rx="3" fill="#15803D"/>
+    <rect x="288" y="344" width="20" height="100" rx="3" fill="#FDE68A"/>
+    <rect x="510" y="348" width="22" height="96" rx="3" fill="#0F766E"/>
+    <rect x="536" y="354" width="20" height="90" rx="3" fill="#EA580C"/>
+    <rect x="560" y="342" width="25" height="102" rx="3" fill="#E7E5E4"/>
+    <rect x="590" y="350" width="19" height="94" rx="3" fill="#D97706"/>
+    <rect x="614" y="346" width="23" height="98" rx="3" fill="#2563EB"/>
+    <rect x="642" y="356" width="20" height="88" rx="3" fill="#16A34A"/>
+    <rect x="666" y="348" width="24" height="96" rx="3" fill="#F59E0B"/>
+  </g>
+  <!-- 중앙 펼쳐진 책과 따뜻한 스탠드 조명 -->
+  <path d="M330 330 Q365 312 400 328 Q435 312 470 330 L470 352 Q435 336 400 350 Q365 336 330 352 Z" fill="#FFFBEB" stroke="#78350F" stroke-width="3"/>
+  <circle cx="400" cy="130" r="34" fill="#FEF3C7" opacity="0.85"/>
+  <path d="M372 125 L428 125 L414 95 L386 95 Z" fill="#EA580C"/>
+  <line x1="400" y1="65" x2="400" y2="95" stroke="#44403C" stroke-width="4"/>
+</svg>

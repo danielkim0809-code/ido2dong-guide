@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="스페셜티 핸드드립 커피와 생과일 주스 일러스트">
+  <rect width="800" height="500" fill="#FAF8F5"/>
+  <circle cx="650" cy="110" r="140" fill="#FFEDD5" opacity="0.7"/>
+  <!-- 카페 원목 테이블 -->
+  <rect x="0" y="355" width="800" height="145" fill="#D6B98C"/>
+  <!-- 핸드드립 서버 & 드리퍼 -->
+  <polygon points="235,245 355,245 372,368 218,368" rx="14" fill="#E0F2FE" opacity="0.65" stroke="#78716C" stroke-width="4"/>
+  <polygon points="226,295 364,295 369,363 221,363" fill="#451A03"/>
+  <path d="M358 265 Q402 270 392 332 L366 335" fill="none" stroke="#44403C" stroke-width="8" stroke-linecap="round"/>
+  <!-- 도자기 드리퍼 -->
+  <polygon points="225,145 365,145 328,242 262,242" fill="#EA580C" stroke="#9A3412" stroke-width="4"/>
+  <!-- 시원한 생과일 수박주스 유리잔 -->
+  <rect x="475" y="175" width="115" height="192" rx="14" fill="#FEE2E2" stroke="#94A3B8" stroke-width="4"/>
+  <rect x="482" y="205" width="101" height="156" rx="10" fill="#EF4444"/>
+  <!-- 얼음과 빨대 -->
+  <rect x="502" y="220" width="28" height="28" rx="6" fill="#FFFFFF" opacity="0.65" transform="rotate(12 516 234)"/>
+  <rect x="538" y="232" width="26" height="26" rx="6" fill="#FFFFFF" opacity="0.65" transform="rotate(-15 551 245)"/>
+  <line x1="548" y1="115" x2="522" y2="285" stroke="#15803D" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="제주시민복지타운광장 노을과 한라산 일러스트">
+  <defs>
+    <linearGradient id="sunsetSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="38%" stop-color="#7C2D12"/>
+      <stop offset="72%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#FDBA74"/>
+    </linearGradient>
+    <linearGradient id="plazaFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#44403C"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sunsetSky)"/>
+  <!-- 노을 해 -->
+  <circle cx="560" cy="215" r="54" fill="#FEF08A" opacity="0.9"/>
+  <circle cx="560" cy="215" r="78" fill="#FDE047" opacity="0.25"/>
+  <!-- 한라산 능선 실루엣 -->
+  <path d="M0 325 Q180 275 345 230 Q395 215 445 228 Q615 272 800 320 L800 360 L0 360 Z" fill="#292524"/>
+  <!-- 광장 잔디와 산책 트랙 -->
+  <rect x="0" y="340" width="800" height="160" fill="url(#plazaFloor)"/>
+  <path d="M-40 470 Q400 355 840 470 L840 500 L-40 500 Z" fill="#57534E"/>
+  <path d="M120 500 Q400 375 680 500 Z" fill="#065F46" opacity="0.65"/>
+  <!-- 광장 가로등 불빛 -->
+  <g>
+    <line x1="170" y1="275" x2="170" y2="395" stroke="#A8A29E" stroke-width="4"/>
+    <circle cx="170" cy="272" r="10" fill="#FEF9C3"/>
+    <circle cx="170" cy="272" r="24" fill="#FDE047" opacity="0.3"/>
+    <line x1="630" y1="275" x2="630" y2="395" stroke="#A8A29E" stroke-width="4"/>
+    <circle cx="630" cy="272" r="10" fill="#FEF9C3"/>
+    <circle cx="630" cy="272" r="24" fill="#FDE047" opacity="0.3"/>
+  </g>
+  <!-- 별빛 -->
+  <circle cx="150" cy="85" r="2.2" fill="#FFFBEB"/>
+  <circle cx="280" cy="60" r="1.8" fill="#FFFBEB"/>
+  <circle cx="460" cy="95" r="2.4" fill="#FFFBEB"/>
+  <circle cx="670" cy="75" r="2" fill="#FFFBEB"/>
+</svg>

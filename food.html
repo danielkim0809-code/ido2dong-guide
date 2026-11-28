@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>이도2동 맛집 & 카페 | 처음 만나는 이도2동</title>
+  <meta name="description" content="제주시 이도2동 도민 단골 맛집과 감성 카페 8곳. 고기국수, 흑돼지 연탄구이, 재첩해장국, 소금빵 베이커리 정보와 출처를 확인하세요." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'sans-serif'],
+            editorial: ['Gowun Batang', 'Georgia', 'serif'],
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+          animation: {
+            'fade-in': 'fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+            'fade-in-delay': 'fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards',
+          },
+        },
+      },
+    };
+  </script>
+  <script>
+    try {
+      if (localStorage.getItem('ido2_theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body class="font-sans break-keep bg-[#FAF8F5] text-stone-900 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-300 min-h-screen flex flex-col">
+
+  <!-- 상단 공통 내비게이션 -->
+  <header class="sticky top-0 z-40 bg-[#FAF8F5]/90 dark:bg-zinc-950/90 backdrop-blur-md border-b border-stone-200/80 dark:border-zinc-800 transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="./index.html" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-orange-600 text-white flex items-center justify-center font-bold text-sm shadow-sm group-hover:bg-orange-700 transition-colors">이도</span>
+        <div>
+          <span class="block font-bold text-base sm:text-lg tracking-tight leading-none text-stone-900 dark:text-white">처음 만나는 이도2동</span>
+          <span class="block text-[11px] text-stone-500 dark:text-zinc-400 mt-0.5">제주시 핵심 로컬 생활권 가이드</span>
+        </div>
+      </a>
+
+      <nav aria-label="주요 메뉴" class="hidden md:flex items-center gap-1">
+        <a href="./index.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-stone-200/60 dark:text-zinc-300 dark:hover:text-white dark:hover:bg-zinc-800 transition-colors">홈</a>
+        <a href="./food.html" aria-current="page" class="px-3.5 py-2 rounded-lg text-sm font-bold bg-orange-100/80 text-orange-700 dark:bg-orange-950/70 dark:text-orange-300">맛집</a>
+        <a href="./places.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-stone-200/60 dark:text-zinc-300 dark:hover:text-white dark:hover:bg-zinc-800 transition-colors">명소</a>
+        <a href="./course.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-stone-200/60 dark:text-zinc-300 dark:hover:text-white dark:hover:bg-zinc-800 transition-colors">하루 코스</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" data-theme-toggle class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-stone-700 dark:text-zinc-200 hover:border-orange-400 dark:hover:border-orange-500 transition-colors cursor-pointer" aria-label="다크 모드 전환">
+          <svg class="icon-moon w-4 h-4 text-stone-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun hidden w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <span class="theme-label">다크 모드</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기" class="md:hidden p-2 rounded-xl border border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-stone-700 dark:text-zinc-200">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" aria-label="모바일 메뉴" class="hidden md:hidden border-t border-stone-200 dark:border-zinc-800 bg-[#FAF8F5] dark:bg-zinc-950 px-4 py-3 space-y-1">
+      <a href="./index.html" class="block px-3.5 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-zinc-300 hover:bg-stone-200/60 dark:hover:bg-zinc-800">홈</a>
+      <a href="./food.html" aria-current="page" class="block px-3.5 py-2.5 rounded-lg text-sm font-bold bg-orange-100/80 text-orange-700 dark:bg-orange-950/70 dark:text-orange-300">맛집</a>
+      <a href="./places.html" class="block px-3.5 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-zinc-300 hover:bg-stone-200/60 dark:hover:bg-zinc-800">명소</a>
+      <a href="./course.html" class="block px-3.5 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-zinc-300 hover:bg-stone-200/60 dark:hover:bg-zinc-800">하루 코스</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <!-- 페이지 헤더 -->
+    <div class="animate-fade-in max-w-3xl">
+      <span class="inline-block px-3 py-1 rounded-full bg-orange-100 dark:bg-orange-950/70 text-orange-700 dark:text-orange-300 text-xs font-bold">LOCAL FOOD & CAFE</span>
+      <h1 class="font-editorial text-3xl sm:text-4xl font-bold mt-3 text-stone-900 dark:text-white">도민들이 줄 서는 이도2동 맛집 & 카페</h1>
+      <p class="text-stone-600 dark:text-zinc-300 mt-2.5 text-sm sm:text-base leading-relaxed">
+        관공서 직장인들의 점심 단골집부터 구남동 골목의 소금빵 성지, 시청 대학로 로스터리 카페까지 실제 이도2동(이도이동) 소재가 확인된 8곳을 소개합니다.
+      </p>
+      <p class="mt-3 text-xs text-stone-500 dark:text-zinc-400">
+        ※ 세부 영업시간·휴무일·메뉴 가격은 매장 사정에 따라 변동될 수 있어 모든 카드에 <strong>방문 전 확인 필요</strong> 항목을 표시했습니다.
+      </p>
+    </div>
+
+    <!-- 가게 카드 그리드 -->
+    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- 1. 골막식당 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-guksu.svg" alt="골막식당 대표 메뉴 고기국수 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">향토·한식 · 천수로</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">골막식당</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">영업시간 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 고기국수, 수육</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              진하고 구수한 돼지 사골 육수에 굵직한 중면과 도톰한 수육을 듬뿍 얹어 내는 제주 대표 고기국수 노포입니다. 재료 소진 시 일찍 마감할 수 있습니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 천수로 12 (이도이동)</p>
+            <p>📚 출처: <a href="https://korean.visitkorea.or.kr" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">대한민국 구석구석(한국관광공사)</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. 형돈 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-blackpork.svg" alt="형돈 연탄불 흑돼지 근고기 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">고기·외식 · 구남동</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">형돈</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">영업시간 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 흑돼지 근고기, 김치찌개</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              관광객보다 도민 단골 비중이 높은 구남로 연탄구이 전문점입니다. 숙성한 두툼한 근고기를 연탄불에 구워내 육즙이 풍부하고 저녁 식사 코스로 제격입니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 구남로 22 (이도이동)</p>
+            <p>📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. 김영미재첩해장국 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-jaecheop.svg" alt="김영미재첩해장국 맑은 재첩국 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">향토·한식 · 구남동</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">김영미재첩해장국</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">휴무일 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 재첩해장국, 닭곰탕, 제육볶음</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              자극적이지 않고 맑고 시원한 재첩 육수와 정갈한 집밥 밑반찬으로 이도2동 주민들의 아침·점심 식사를 책임지는 숨은 로컬 밥집입니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 구남로8길 4-17, 1층 (이도이동)</p>
+            <p>📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. 빵귿 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-bakery.svg" alt="빵귿 시오빵 소금빵과 애플잠봉뵈르 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">카페·베이커리 · 구남동</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">빵귿</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">품절·휴무 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 시오빵(소금빵), 애플잠봉뵈르</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              구남동 조용한 골목에 자리한 제주 대표 소금빵 베이커리입니다. 겉은 바삭하고 버터 풍미가 촉촉하게 배어 있어 산책 전 테이크아웃 코스로 인기가 높습니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 구남동6길 45-1, 1층 (이도이동)</p>
+            <p>📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. 커피파인더 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-coffee.svg" alt="커피파인더 핸드드립 커피와 수박주스 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">카페·베이커리 · 제주시청</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">커피파인더</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">계절메뉴 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 핸드드립 커피, 생과일 수박주스</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              제주시청 인근 골목에 자리한 2층 규모의 스페셜티 전문 로스터리 카페입니다. 원두 개성을 살린 드립 커피와 계절 과일 음료로 사랑받습니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 서광로32길 20 (이도이동)</p>
+            <p>📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. 솔트스톤 브이점 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-latte.svg" alt="솔트스톤 브이점 솔트크림라떼 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">카페·베이커리 · 광양길</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">솔트스톤 브이점</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">영업시간 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 솔트크림라떼, 솔트티라미수라떼</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              1976년 태권V 조형물과 레트로 건축 스토리를 담은 시청 뒤편 이색 공간입니다. 짭조름하고 고소한 시그니처 솔트 크림 커피가 매력적입니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 광양14길 14-1 (이도이동)</p>
+            <p>📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. 순이네해장국 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-haejangguk.svg" alt="순이네해장국 얼큰한 해장국 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">향토·한식 · 오복길</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">순이네해장국</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">영업시간 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 해장국, 묵은지김치찜</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              제주교육박물관 바로 인근에 위치해 오전 박물관 관람 후 들르기 좋은 식당입니다. 깊은 맛의 제주식 해장국과 푹 익힌 묵은지김치찜을 선보입니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 오복4길 8 (이도이동)</p>
+            <p>📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8. 덕성원 이도동점 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/food-chinese.svg" alt="덕성원 이도동점 중화요리 짬뽕과 게살볶음밥 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-stone-900/80 text-white text-[11px] font-semibold">중화요리 · 천수로</span>
+        </div>
+        <div class="p-5 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-lg font-bold text-stone-900 dark:text-white">덕성원 이도동점</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">브레이크타임 확인 필요</span>
+            </div>
+            <p class="mt-1.5 text-xs font-semibold text-orange-600 dark:text-orange-400">대표 메뉴: 삼선짬뽕, 게살볶음밥, 탕수육</p>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              제주에서 오랜 역사를 이어온 중화요리 브랜드의 이도동 지점으로, 푸짐한 해물 짬뽕과 깔끔한 홀 좌석 덕분에 가족·동행 식사 장소로 인기가 많습니다.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400 space-y-1">
+            <p>📍 주소: 제주시 천수로6길 7-1 (이도이동)</p>
+            <p>📚 출처: <a href="https://map.naver.com" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">네이버 지도 주소·장소 등록 확인</a> · 일러스트 자체 제작</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- 공통 푸터 -->
+  <footer class="border-t border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 py-10 transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 text-xs text-stone-500 dark:text-zinc-400">
+      <div class="space-y-1.5">
+        <p class="font-bold text-sm text-stone-800 dark:text-zinc-200">처음 만나는 이도2동 · 동네 가이드 웹사이트</p>
+        <p>장소 정보 출처: 제주관광공사 비짓제주(visitjeju.net), 대한민국 구석구석, 네이버 지도 장소 등록 정보</p>
+        <p>이미지 출처 및 사용 조건: 자체 제작 SVG 음식 일러스트 · 저작권 제한 없이 자유 이용 가능 (참고용 연출 일러스트)</p>
+      </div>
+      <div class="flex flex-wrap gap-4 font-medium text-stone-600 dark:text-zinc-300">
+        <a href="./index.html" class="hover:text-orange-600">홈</a>
+        <a href="./food.html" class="hover:text-orange-600">맛집</a>
+        <a href="./places.html" class="hover:text-orange-600">명소</a>
+        <a href="./course.html" class="hover:text-orange-600">하루 코스</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

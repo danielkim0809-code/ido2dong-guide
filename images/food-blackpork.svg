@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="제주 연탄불 흑돼지 근고기 구이 일러스트">
+  <defs>
+    <radialGradient id="coalGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="55%" stop-color="#9A3412"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="#292524"/>
+  <!-- 원형 테이블 상판 -->
+  <rect x="50" y="35" width="700" height="430" rx="28" fill="#44403C"/>
+  <!-- 연탄 화로 및 석쇠 -->
+  <circle cx="400" cy="250" r="185" fill="#1C1917" stroke="#78716C" stroke-width="10"/>
+  <circle cx="400" cy="250" r="152" fill="url(#coalGlow)"/>
+  <!-- 석쇠 그릴 선 -->
+  <g stroke="#A8A29E" stroke-width="3" opacity="0.65">
+    <line x1="245" y1="180" x2="555" y2="180"/>
+    <line x1="225" y1="215" x2="575" y2="215"/>
+    <line x1="220" y1="250" x2="580" y2="250"/>
+    <line x1="225" y1="285" x2="575" y2="285"/>
+    <line x1="245" y1="320" x2="555" y2="320"/>
+  </g>
+  <!-- 두툼한 흑돼지 근고기 덩어리 -->
+  <g stroke="#7C2D12" stroke-width="4">
+    <rect x="265" y="155" width="135" height="86" rx="22" fill="#FDBA74"/>
+    <path d="M285 178 L378 178 M285 198 L378 198 M285 218 L378 218" stroke="#9A3412" stroke-width="5" stroke-linecap="round"/>
+    <rect x="275" y="258" width="125" height="78" rx="20" fill="#FB923C"/>
+    <path d="M295 280 L380 280 M295 302 L380 302" stroke="#7C2D12" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- 보글보글 끓는 제주 멜젓 종지 -->
+  <circle cx="478" cy="222" r="46" fill="#D6D3D1" stroke="#78716C" stroke-width="5"/>
+  <circle cx="478" cy="222" r="35" fill="#9A3412"/>
+  <circle cx="468" cy="215" r="7" fill="#16A34A"/>
+  <circle cx="488" cy="228" r="7" fill="#DC2626"/>
+  <circle cx="476" cy="232" r="6" fill="#FEF3C7"/>
+  <!-- 구운 마늘과 버섯 -->
+  <circle cx="458" cy="302" r="24" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <circle cx="508" cy="295" r="22" fill="#FDE68A" stroke="#D97706" stroke-width="3"/>
+  <!-- 쌈채소 접시 -->
+  <circle cx="142" cy="140" r="56" fill="#FAF8F5"/>
+  <circle cx="135" cy="135" r="36" fill="#16A34A"/>
+  <circle cx="152" cy="148" r="30" fill="#22C55E"/>
+  <!-- 쌈장 종지 -->
+  <circle cx="658" cy="360" r="44" fill="#FAF8F5"/>
+  <circle cx="658" cy="360" r="28" fill="#B45309"/>
+</svg>

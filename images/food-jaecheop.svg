@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="맑고 시원한 재첩 해장국 한 상 일러스트">
+  <rect width="800" height="500" fill="#FAF8F5"/>
+  <rect x="80" y="55" width="640" height="390" rx="26" fill="#E7E5E4" stroke="#D6D3D1" stroke-width="4"/>
+  <!-- 검은 뚝배기 재첩국 -->
+  <circle cx="320" cy="260" r="150" fill="#1C1917" stroke="#44403C" stroke-width="10"/>
+  <!-- 뽀얗고 맑은 재첩 육수 -->
+  <circle cx="320" cy="260" r="126" fill="#ECFDF5"/>
+  <circle cx="320" cy="260" r="110" fill="#D1FAE5" opacity="0.65"/>
+  <!-- 초록 부추 고명과 재첩 조개 -->
+  <g stroke="#15803D" stroke-width="6" stroke-linecap="round">
+    <line x1="255" y1="245" x2="310" y2="225"/><line x1="275" y1="268" x2="340" y2="248"/>
+    <line x1="305" y1="285" x2="368" y2="262"/><line x1="285" y1="230" x2="348" y2="275"/>
+    <line x1="325" y1="220" x2="375" y2="245"/>
+  </g>
+  <g fill="#F5F5F4" stroke="#78716C" stroke-width="2.5">
+    <ellipse cx="272" cy="295" rx="18" ry="12"/><ellipse cx="358" cy="298" rx="18" ry="12"/>
+    <ellipse cx="318" cy="316" rx="18" ry="12"/><ellipse cx="255" cy="222" rx="16" ry="11"/>
+  </g>
+  <!-- 따끈한 공깃밥 -->
+  <circle cx="565" cy="315" r="72" fill="#57534E"/>
+  <circle cx="565" cy="315" r="58" fill="#FFFFFF"/>
+  <!-- 정갈한 밑반찬 3종 -->
+  <rect x="495" y="105" width="78" height="78" rx="14" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="3"/>
+  <circle cx="534" cy="144" r="24" fill="#DC2626"/>
+  <rect x="590" y="105" width="78" height="78" rx="14" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="3"/>
+  <circle cx="629" cy="144" r="24" fill="#F59E0B"/>
+</svg>

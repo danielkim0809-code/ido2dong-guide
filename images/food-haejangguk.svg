@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="얼큰한 제주식 해장국과 묵은지김치찜 일러스트">
+  <rect width="800" height="500" fill="#F5EFE6"/>
+  <rect x="85" y="55" width="630" height="390" rx="26" fill="#E6D5B8"/>
+  <!-- 뚝배기 -->
+  <circle cx="355" cy="255" r="158" fill="#1C1917" stroke="#44403C" stroke-width="10"/>
+  <!-- 진하고 얼큰한 국물 -->
+  <circle cx="355" cy="255" r="134" fill="#B91C1C"/>
+  <circle cx="355" cy="255" r="112" fill="#DC2626"/>
+  <!-- 콩나물, 우거지, 소고기, 다진 마늘 고명 -->
+  <g stroke="#FEF08A" stroke-width="5" stroke-linecap="round">
+    <path d="M295 245 Q335 215 375 245"/><path d="M310 272 Q355 245 405 272"/><path d="M285 288 Q340 268 388 295"/>
+  </g>
+  <g fill="#15803D">
+    <circle cx="325" cy="222" r="14"/><circle cx="392" cy="235" r="15"/><circle cx="355" cy="308" r="14"/>
+  </g>
+  <circle cx="355" cy="252" r="20" fill="#FEF9C3"/>
+  <!-- 수저와 공깃밥 -->
+  <circle cx="595" cy="220" r="65" fill="#44403C"/>
+  <circle cx="595" cy="220" r="52" fill="#FFFFFF"/>
+  <rect x="555" y="325" width="95" height="14" rx="7" fill="#A8A29E"/>
+  <circle cx="550" cy="332" r="22" fill="#A8A29E"/>
+</svg>

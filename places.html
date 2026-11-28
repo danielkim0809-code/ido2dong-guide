@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>동네 명소 & 산책 | 처음 만나는 이도2동</title>
+  <meta name="description" content="제주시 이도2동의 역사·문화 공간과 도심 공원 명소 7곳. 구 제주도청사, 제주교육박물관, 제주도서관, 한마음근린공원, 구남동 벚꽃길 찾아가는 방법을 안내합니다." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'sans-serif'],
+            editorial: ['Gowun Batang', 'Georgia', 'serif'],
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+          animation: {
+            'fade-in': 'fadeInUp 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards',
+          },
+        },
+      },
+    };
+  </script>
+  <script>
+    try {
+      if (localStorage.getItem('ido2_theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body class="font-sans break-keep bg-[#FAF8F5] text-stone-900 dark:bg-zinc-950 dark:text-zinc-100 transition-colors duration-300 min-h-screen flex flex-col">
+
+  <!-- 상단 공통 내비게이션 -->
+  <header class="sticky top-0 z-40 bg-[#FAF8F5]/90 dark:bg-zinc-950/90 backdrop-blur-md border-b border-stone-200/80 dark:border-zinc-800 transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="./index.html" class="flex items-center gap-2.5 group shrink-0">
+        <span class="w-9 h-9 rounded-xl bg-orange-600 text-white flex items-center justify-center font-bold text-sm shadow-sm group-hover:bg-orange-700 transition-colors">이도</span>
+        <div>
+          <span class="block font-bold text-base sm:text-lg tracking-tight leading-none text-stone-900 dark:text-white">처음 만나는 이도2동</span>
+          <span class="block text-[11px] text-stone-500 dark:text-zinc-400 mt-0.5">제주시 핵심 로컬 생활권 가이드</span>
+        </div>
+      </a>
+
+      <nav aria-label="주요 메뉴" class="hidden md:flex items-center gap-1">
+        <a href="./index.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-stone-200/60 dark:text-zinc-300 dark:hover:text-white dark:hover:bg-zinc-800 transition-colors">홈</a>
+        <a href="./food.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-stone-200/60 dark:text-zinc-300 dark:hover:text-white dark:hover:bg-zinc-800 transition-colors">맛집</a>
+        <a href="./places.html" aria-current="page" class="px-3.5 py-2 rounded-lg text-sm font-bold bg-orange-100/80 text-orange-700 dark:bg-orange-950/70 dark:text-orange-300">명소</a>
+        <a href="./course.html" class="px-3.5 py-2 rounded-lg text-sm font-medium text-stone-600 hover:text-stone-900 hover:bg-stone-200/60 dark:text-zinc-300 dark:hover:text-white dark:hover:bg-zinc-800 transition-colors">하루 코스</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" data-theme-toggle class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold border border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-stone-700 dark:text-zinc-200 hover:border-orange-400 dark:hover:border-orange-500 transition-colors cursor-pointer" aria-label="다크 모드 전환">
+          <svg class="icon-moon w-4 h-4 text-stone-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+          <svg class="icon-sun hidden w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path stroke-linecap="round" stroke-linejoin="round" d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          <span class="theme-label">다크 모드</span>
+        </button>
+
+        <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기" class="md:hidden p-2 rounded-xl border border-stone-200 dark:border-zinc-700 bg-white dark:bg-zinc-900 text-stone-700 dark:text-zinc-200">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" aria-label="모바일 메뉴" class="hidden md:hidden border-t border-stone-200 dark:border-zinc-800 bg-[#FAF8F5] dark:bg-zinc-950 px-4 py-3 space-y-1">
+      <a href="./index.html" class="block px-3.5 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-zinc-300 hover:bg-stone-200/60 dark:hover:bg-zinc-800">홈</a>
+      <a href="./food.html" class="block px-3.5 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-zinc-300 hover:bg-stone-200/60 dark:hover:bg-zinc-800">맛집</a>
+      <a href="./places.html" aria-current="page" class="block px-3.5 py-2.5 rounded-lg text-sm font-bold bg-orange-100/80 text-orange-700 dark:bg-orange-950/70 dark:text-orange-300">명소</a>
+      <a href="./course.html" class="block px-3.5 py-2.5 rounded-lg text-sm font-medium text-stone-700 dark:text-zinc-300 hover:bg-stone-200/60 dark:hover:bg-zinc-800">하루 코스</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <!-- 페이지 헤더 -->
+    <div class="animate-fade-in max-w-3xl">
+      <span class="inline-block px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-950/70 text-teal-800 dark:text-teal-300 text-xs font-bold">PLACES & WALKS</span>
+      <h1 class="font-editorial text-3xl sm:text-4xl font-bold mt-3 text-stone-900 dark:text-white">걸을수록 정이 드는 이도2동 명소 7선</h1>
+      <p class="text-stone-600 dark:text-zinc-300 mt-2.5 text-sm sm:text-base leading-relaxed">
+        입장료 부담 없이 둘러보는 근대 건축유산과 교육박물관부터 산책하기 좋은 황톳길 공원, 한라산 노을 명소 광장까지 대중교통으로 찾아가는 방법과 함께 소개합니다.
+      </p>
+      <p class="mt-3 text-xs text-stone-500 dark:text-zinc-400">
+        ※ 실시간 시내버스 노선 번호와 문화시설 정기 휴관일은 방문 전 지도 앱이나 공식 누리집에서 <strong>확인 필요</strong>합니다.
+      </p>
+    </div>
+
+    <!-- 명소 카드 그리드 -->
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <!-- 1. 제주시청 본관 (구 제주도청사) -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/place-cityhall.svg" alt="국가등록문화유산 제주시청 본관 구 제주도청사 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-teal-800/90 text-white text-[11px] font-semibold">역사·문화 · 국가등록문화유산</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <h2 class="text-xl font-bold text-stone-900 dark:text-white">제주시청 본관 (구 제주도청사)</h2>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              1952년 11월 한국전쟁의 어려운 여건 속에서 완공된 근대 관청 건물로, 국가등록문화유산(구 제155호)으로 지정되어 있습니다. 돌출된 현관 포치와 3층 탑 구조가 인상적이며 현재도 실제 청사로 쓰이므로 외관 산책 위주로 감상하는 것을 추천합니다.
+            </p>
+            <div class="mt-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-800/70 text-xs text-stone-700 dark:text-zinc-300 space-y-1">
+              <p><strong>🚌 찾아가는 방법:</strong> 제주국제공항에서 시내 간선버스 탑승 후 <strong>'제주시청'</strong> 정류장 하차 도보 2분 (실시간 노선번호 지도 앱 확인 필요)</p>
+              <p><strong>📍 주소:</strong> 제주시 광양9길 10 (이도이동)</p>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400">
+            📚 출처: <a href="https://www.heritage.go.kr" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">국가유산청 국가유산포털</a> · 한국민족문화대백과사전 (일러스트 자체 제작)
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. 한마음근린공원 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/place-park.png" alt="한마음근린공원 황톳길과 나무 그늘 풍경" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-800/90 text-white text-[11px] font-semibold">공원·산책 · 베라체 인근</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <h2 class="text-xl font-bold text-stone-900 dark:text-white">한마음근린공원</h2>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              이도2동 베라체 주거타운 인근에 조성된 대표적인 도심 힐링 공원입니다. 깔끔하게 정비된 황톳길 산책로와 원형 광장, 울창한 나무 벤치가 어우러져 빵과 커피를 테이크아웃해 쉬어가기 좋습니다.
+            </p>
+            <div class="mt-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-800/70 text-xs text-stone-700 dark:text-zinc-300 space-y-1">
+              <p><strong>🚌 찾아가는 방법:</strong> 시내버스 탑승 후 <strong>'한일베라체'</strong> 또는 인근 연북로 정류장 하차 도보 약 5분</p>
+              <p><strong>📍 주소:</strong> 제주시 연북로 214 일대 (지번: 이도이동 1942-1)</p>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400">
+            📚 출처: <a href="http://jeju.grandculture.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">디지털제주문화대전(한국학중앙연구원)</a> (사진: AI 자체 생성 연출 에셋)
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. 제주교육박물관 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/place-museum.svg" alt="제주교육박물관 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-teal-800/90 text-white text-[11px] font-semibold">역사·문화 · 무료 관람</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-xl font-bold text-stone-900 dark:text-white">제주교육박물관</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">휴관일 확인 필요</span>
+            </div>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              탐라 시대 서당 교육부터 근현대 제주 학교 풍경, 옛 교과서와 정겨운 교실 재현 공간까지 알차게 전시한 박물관입니다. 비 오는 날이나 더운 날 실내 코스로도 훌륭합니다.
+            </p>
+            <div class="mt-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-800/70 text-xs text-stone-700 dark:text-zinc-300 space-y-1">
+              <p><strong>🚌 찾아가는 방법:</strong> <strong>'동광양'</strong> 또는 <strong>'제주시청'</strong> 버스 정류장 하차 후 오복4길 방면 도보 약 8~10분</p>
+              <p><strong>📍 주소:</strong> 제주시 오복4길 25 (이도이동)</p>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400">
+            📚 출처: <a href="https://org.jje.go.kr/jjemuseum" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">제주교육박물관 공식 누리집</a> · 비짓제주 (일러스트 자체 제작)
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. 구남동 벚꽃길 & 골목 산책 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/place-gunamdong.svg" alt="구남동 벚꽃길과 동네 카페 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-800/90 text-white text-[11px] font-semibold">공원·산책 · 로컬 골목</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-xl font-bold text-stone-900 dark:text-white">구남동 벚꽃길 & 카페골목</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">봄 개화시기 확인 필요</span>
+            </div>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              이도이동 구남마을 일대는 도민들이 아끼는 숨은 봄 벚꽃 산책 명소입니다. 꽃철이 아니더라도 조용하고 단정한 골목마다 개성 있는 개인 빵집과 디저트 카페가 자리해 사계절 산책 코스로 사랑받습니다.
+            </p>
+            <div class="mt-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-800/70 text-xs text-stone-700 dark:text-zinc-300 space-y-1">
+              <p><strong>🚌 찾아가는 방법:</strong> <strong>'제주지방법원'</strong> 또는 <strong>'구남동'</strong> 인근 정류장 하차 후 구남로 방면 도보 5분</p>
+              <p><strong>📍 주소:</strong> 제주시 구남로 · 구남동6길 일대 (이도이동)</p>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400">
+            📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> 구남동 상권 정보 (일러스트 자체 제작)
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. 제주도서관 & 제주학생문화원 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/place-library.svg" alt="제주도서관 및 학생문화원 숲속 독서 공간 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-teal-800/90 text-white text-[11px] font-semibold">역사·문화 · 도서관·전시</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-xl font-bold text-stone-900 dark:text-white">제주도서관 & 제주학생문화원</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">휴관·전시일정 확인 필요</span>
+            </div>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              이도이동 푸른 녹지대에 나란히 자리한 대표 공공 도서관과 문화예술 회관입니다. 나무 그늘 산책로를 걷고 조용히 책장을 넘기며 여행 중 차분한 쉼표를 찍을 수 있습니다.
+            </p>
+            <div class="mt-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-800/70 text-xs text-stone-700 dark:text-zinc-300 space-y-1">
+              <p><strong>🚌 찾아가는 방법:</strong> <strong>'제주학생문화원'</strong> 또는 <strong>'제주도서관'</strong> 버스 정류장 하차 도보 3분</p>
+              <p><strong>📍 주소:</strong> 제주시 신성로 108 / 연삼로 489 (이도이동 414)</p>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400">
+            📚 출처: <a href="https://org.jje.go.kr/jejulib" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">제주도서관 공식 누리집</a> · 비짓제주 (일러스트 자체 제작)
+          </div>
+        </div>
+      </article>
+
+      <!-- 6. 제주시민복지타운광장 -->
+      <article data-reveal class="opacity-0 translate-y-6 group rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/place-plaza.svg" alt="제주시민복지타운광장 저녁 노을과 한라산 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-emerald-800/90 text-white text-[11px] font-semibold">공원·산책 · 한라산 조망</span>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <h2 class="text-xl font-bold text-stone-900 dark:text-white">제주시민복지타운광장</h2>
+              <span class="shrink-0 text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">축제 일정 확인 필요</span>
+            </div>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              높은 건물에 가리지 않아 도심 한복판에서 한라산 능선과 노을을 시원하게 바라볼 수 있는 대형 열린 광장입니다. 저녁 식사 후 평탄한 산책로를 따라 바람을 쐬며 하루를 마무리하기 좋습니다.
+            </p>
+            <div class="mt-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-800/70 text-xs text-stone-700 dark:text-zinc-300 space-y-1">
+              <p><strong>🚌 찾아가는 방법:</strong> <strong>'제주보건소'</strong> 또는 <strong>'정부제주지방합동청사'</strong> 정류장 하차 후 바로 진입</p>
+              <p><strong>📍 주소:</strong> 제주시 연삼로 286 일대 (행정동 이도2동 권역)</p>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400">
+            📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> · 제주시청 공식 누리집 (일러스트 자체 제작)
+          </div>
+        </div>
+      </article>
+
+      <!-- 7. 제주시청 대학로 & 봉목장 로컬 굿즈 -->
+      <article data-reveal class="opacity-0 translate-y-6 group md:col-span-2 rounded-2xl overflow-hidden bg-white dark:bg-zinc-900 border border-stone-200 dark:border-zinc-800 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 grid grid-cols-1 md:grid-cols-12">
+        <div class="md:col-span-5 relative aspect-[16/10] md:aspect-auto overflow-hidden bg-stone-100 dark:bg-zinc-800">
+          <img src="./images/place-street.svg" alt="제주시청 대학로와 로컬 소품샵 골목 일러스트" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+          <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-orange-600 text-white text-[11px] font-semibold">로컬라이프 · 골목탐방</span>
+        </div>
+        <div class="md:col-span-7 p-6 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h2 class="text-xl font-bold text-stone-900 dark:text-white">제주시청 대학로 골목 & 로컬 굿즈샵(봉목장)</h2>
+              <span class="text-[11px] px-2 py-0.5 rounded-md bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-semibold">매장 운영시간 확인 필요</span>
+            </div>
+            <p class="mt-2 text-sm text-stone-600 dark:text-zinc-300 leading-relaxed">
+              제주시청 뒤편으로 펼쳐진 대학로 골목은 제주 청년들과 여행자들이 어우러지는 가장 생동감 있는 거리입니다. 조금 더 로컬 골목으로 걸어 들어가면 제주의 신화와 자연을 귀여운 캐릭터 인형·키링으로 담아낸 로컬 콘텐츠 공간 <strong>'봉목장(가령로 34, 지하 1층)'</strong>에서 특별한 제주 기념품도 만날 수 있습니다.
+            </p>
+            <div class="mt-3 p-3 rounded-xl bg-stone-50 dark:bg-zinc-800/70 text-xs text-stone-700 dark:text-zinc-300 space-y-1">
+              <p><strong>🚌 찾아가는 방법:</strong> <strong>'제주시청'</strong> 정류장 하차 시 대학로 즉시 연결 / 봉목장은 동광양·가령로 방면 도보 약 12분</p>
+              <p><strong>📍 주소:</strong> 제주시 광양10길 일대 및 가령로 34 지하 1층 (이도이동)</p>
+            </div>
+          </div>
+          <div class="pt-3 border-t border-stone-100 dark:border-zinc-800 text-xs text-stone-500 dark:text-zinc-400">
+            📚 출처: <a href="https://www.visitjeju.net" target="_blank" rel="noopener noreferrer" class="underline hover:text-orange-600">비짓제주(제주관광공사)</a> 공식 등록 콘텐츠 확인 (일러스트 자체 제작)
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- 공통 푸터 -->
+  <footer class="border-t border-stone-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 py-10 transition-colors duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 text-xs text-stone-500 dark:text-zinc-400">
+      <div class="space-y-1.5">
+        <p class="font-bold text-sm text-stone-800 dark:text-zinc-200">처음 만나는 이도2동 · 동네 가이드 웹사이트</p>
+        <p>장소 정보 출처: 국가유산청, 비짓제주(제주관광공사), 제주교육박물관, 제주도서관, 디지털제주문화대전</p>
+        <p>이미지 출처 및 사용 조건: 자체 생성 AI 에셋(공원 풍경) 및 자체 제작 SVG 일러스트 · 자유 이용 가능</p>
+      </div>
+      <div class="flex flex-wrap gap-4 font-medium text-stone-600 dark:text-zinc-300">
+        <a href="./index.html" class="hover:text-orange-600">홈</a>
+        <a href="./food.html" class="hover:text-orange-600">맛집</a>
+        <a href="./places.html" class="hover:text-orange-600">명소</a>
+        <a href="./course.html" class="hover:text-orange-600">하루 코스</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

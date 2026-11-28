@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="솔트크림라떼와 솔트티라미수라떼 카페 일러스트">
+  <rect width="800" height="500" fill="#F5F5F4"/>
+  <rect x="0" y="360" width="800" height="140" fill="#44403C"/>
+  <!-- 레트로 무드 아치 배경 -->
+  <path d="M220 360 L220 155 A180 180 0 0 1 580 155 L580 360 Z" fill="#FFEDD5"/>
+  <!-- 솔트크림라떼 유리잔 -->
+  <rect x="265" y="165" width="115" height="198" rx="14" fill="#FFFFFF" stroke="#A8A29E" stroke-width="4"/>
+  <rect x="272" y="225" width="101" height="132" rx="8" fill="#78350F"/>
+  <!-- 꾸덕한 솔트크림 층 -->
+  <path d="M270 175 Q322 155 375 175 L373 232 Q322 244 272 232 Z" fill="#FFFBEB"/>
+  <!-- 솔트티라미수라떼 유리잔 -->
+  <rect x="425" y="185" width="115" height="178" rx="14" fill="#FFFFFF" stroke="#A8A39E" stroke-width="4"/>
+  <rect x="432" y="242" width="101" height="115" rx="8" fill="#451A03"/>
+  <path d="M430 195 Q482 178 535 195 L533 246 Q482 256 432 246 Z" fill="#FEF3C7"/>
+  <!-- 코코아 파우더 토핑 -->
+  <ellipse cx="482" cy="195" rx="48" ry="10" fill="#92400E"/>
+</svg>
